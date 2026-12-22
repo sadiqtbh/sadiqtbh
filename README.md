@@ -1,16 +1,18 @@
-## Hi there 👋
+# Yeasin Arafat Sadiq
 
-<!--
-**sadiqtbh/sadiqtbh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer. I create apps and design digital experiences, building free apps for everyday use.
 
-Here are some ideas to get you started:
+## Sites
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [sadiqtbh.dev](https://sadiqtbh.dev/) — my website
+- [Sadiq UI](https://ui.sadiqtbh.dev/) — free CSS components, animations, icons, gradients and UI patterns
+- [Tools by Sadiq](https://tools.sadiqtbh.dev/) — free browser-based tools, including PDF tools
+- [TypeGrid](https://typegrid.site/) — offline notes for Windows and Android
+
+## Apps
+
+- [TypeGrid](https://github.com/sadiqtbh/TypeGrid) — offline note-taking app for Windows & Android
+- [QuickCapture](https://github.com/sadiqtbh/QuickCapture) — capture notes, screenshots and voice recordings
+- [FocusFlow](https://github.com/sadiqtbh/FocusFlow) — focus timer app
+- [TypePilot](https://github.com/sadiqtbh/TypePilot) — free typing speed test and training app
+- [QuickClip](https://github.com/sadiqtbh/QuickClip) — free screen recorder

@@ -1,18 +1,13 @@
-# Yeasin Arafat Sadiq
+# Yeasin Arafat Sadiq — software developer
 
-Software developer. I create apps and design digital experiences, building free apps for everyday use.
+I build focused tools that do one job well. Free to use, open to everyone.
+No accounts, no subscriptions, no telemetry in my apps.
 
-## Sites
-
-- [sadiqtbh.dev](https://sadiqtbh.dev/) — my website
-- [Sadiq UI](https://ui.sadiqtbh.dev/) — free CSS components, animations, icons, gradients and UI patterns
-- [Tools by Sadiq](https://tools.sadiqtbh.dev/) — free browser-based tools, including PDF tools
-- [TypeGrid](https://typegrid.site/) — offline notes for Windows and Android
+- 🌐 [sadiqtbh.dev](https://sadiqtbh.dev) — home, all apps and writing
+- 🎨 [Sadiq UI](https://ui.sadiqtbh.dev) — 59 components & pages, live previews, open code
+- 🧰 [Tools by Sadiq](https://tools.sadiqtbh.dev) — 95 free browser tools, files stay on your device
 
 ## Apps
+[TypeGrid](https://typegrid.site) · [Docklume](https://docklume.click) · [OneAppDock](https://sadiqtbh.dev/apps/oneappdock) · [DeskInbox](https://sadiqtbh.dev/apps/deskinbox) · [LayerCraft](https://sadiqtbh.dev/apps/layercraft) · [NoTrace Files](https://sadiqtbh.dev/apps/notracefiles) · [OVPNix](https://sadiqtbh.dev/apps/ovpnix) · [GrizzlyProxy](https://sadiqtbh.dev/apps/grizzlyproxy) · [LibrePix](https://sadiqtbh.dev/apps/librepix) · [LibrePDF](https://sadiqtbh.dev/apps/librepdf) · [PlaceShift](https://sadiqtbh.dev/apps/placeshift)
 
-- [TypeGrid](https://github.com/sadiqtbh/TypeGrid) — offline note-taking app for Windows & Android
-- [QuickCapture](https://github.com/sadiqtbh/QuickCapture) — capture notes, screenshots and voice recordings
-- [FocusFlow](https://github.com/sadiqtbh/FocusFlow) — focus timer app
-- [TypePilot](https://github.com/sadiqtbh/TypePilot) — free typing speed test and training app
-- [QuickClip](https://github.com/sadiqtbh/QuickClip) — free screen recorder
+Built by Yeasin Arafat Sadiq — https://sadiqtbh.dev
